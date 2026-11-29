@@ -24,7 +24,6 @@ export function generateTree(childrenCount, level) {
         const div = document.createElement('div');
         div.className = `item_${currentLevel}`;
 
-        // Если мы еще не достигли максимальной глубины, создаем потомков
         if (currentLevel < level) {
             for (let i = 0; i < childrenCount; i++) {
                 div.appendChild(createNode(currentLevel + 1));
